@@ -28,8 +28,6 @@ $${{\color{#ce4627}{\textsf{Pony Towns Kon-El confirmed (˶>⩊<˶)\}}}}$$
 
 $${{\color{#a90000}{\textsf{૮₍｡•̀ ﻌ •́｡₎ა  𓂅  Kon or Kent ⸝⸝ Furry     ,    No Masc terms preferred  .   She/Pup 𐂯 .ᐟ⸝⸝  \}}}}$$
 
-$${{\color{#d98213}{\textsf{‧˚꒰🐾   ◞ Panromantic    ಄    Bigender ಄    Pupgender ୭˚. \}}}}$$
+$${{\color{#d98213}{\textsf{‧˚꒰🐾   ◞ Panromantic    ಄    Genderfluid ಄    Pupgender ୭˚. \}}}}$$
 
 $${{\color{#2554b4}{\textsf{ ฅ ฅ 𑣲 15 y.o ᛝ 08/13/2011    ★ Kon-El IRL ˚ Fictkin     . 𝑺uperman fan ‹𝟹 ૮˶- ﻌ -˶ა⌒)ᦱ  \}}}}$$
-
-$${{\color{#76a63d}{\textsf{ꗞ NUMB 1 GUY GARDNER GLAZER AND FAN!!! 💚  Hes the best Green Lantern change my mind yo ⟢ \}}}}$$
