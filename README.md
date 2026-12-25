@@ -28,6 +28,6 @@ $${{\color{#ce4627}{\textsf{Pony Towns Kon-El confirmed (˶>⩊<˶)\}}}}$$
 
 $${{\color{#a90000}{\textsf{૮₍｡•̀ ﻌ •́｡₎ა  𓂅  Kon or Kent ⸝⸝ Furry     ,    Otherkin .   She/Pup 𐂯 .ᐟ⸝⸝  \}}}}$$
 
-$${{\color{#d98213}{\textsf{‧˚꒰🐾   ◞ Panromantic    ಄    Genderfluid ಄    Pupgender ୭˚. \}}}}$$
+$${{\color{#d98213}{\textsf{‧˚꒰🐾   ◞ Panromantic    ಄   Bigender ಄    Pupgender ୭˚. \}}}}$$
 
 $${{\color{#2554b4}{\textsf{ ฅ ฅ 𑣲 15 y.o ᛝ 08/13/2011    ★ Kon-El IRL ˚ Fictkin     . 𝑺uperman fan ‹𝟹 ૮˶- ﻌ -˶ა⌒)ᦱ  \}}}}$$
