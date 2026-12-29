@@ -31,3 +31,5 @@ $${{\color{#a90000}{\textsf{૮₍｡•̀ ﻌ •́｡₎ა  𓂅  Kon or Kent
 $${{\color{#d98213}{\textsf{‧˚꒰🐾   ◞ Panromantic    ಄   Bigender ಄    Pupgender ୭˚. \}}}}$$
 
 $${{\color{#2554b4}{\textsf{ ฅ ฅ 𑣲 15 y.o ᛝ 08/13/2011    ★ Kon-El IRL ˚ Fictkin     . 𝑺uperman fan ‹𝟹 ૮˶- ﻌ -˶ა⌒)ᦱ  \}}}}$$
+
+<img width="1152" height="2048" alt="download (2)" src="https://github.com/user-attachments/assets/f63684a3-61ed-4e4f-8b51-770990850ed8" />
