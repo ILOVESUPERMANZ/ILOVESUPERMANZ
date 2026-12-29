@@ -32,4 +32,4 @@ $${{\color{#d98213}{\textsf{‧˚꒰🐾   ◞ Panromantic    ಄   Bigender ಄
 
 $${{\color{#2554b4}{\textsf{ ฅ ฅ 𑣲 15 y.o ᛝ 08/13/2011    ★ Kon-El IRL ˚ Fictkin     . 𝑺uperman fan ‹𝟹 ૮˶- ﻌ -˶ა⌒)ᦱ  \}}}}$$
 
-<img width="1152" height="2048" alt="download (2)" src="https://github.com/user-attachments/assets/f63684a3-61ed-4e4f-8b51-770990850ed8" />
+<img width="933" height="69" alt="Screenshot 2026-12-29 163655" src="https://github.com/user-attachments/assets/de92767b-7bc3-49c3-93dd-3324974efa91" />
